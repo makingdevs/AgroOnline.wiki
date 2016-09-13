@@ -3,4 +3,4 @@
 # Objetivo
 Nuestro objetivo es unir a los productores y comerciantes de México en un lugar donde puedan vender y comprar los productos que se tienen.
 
-###[[Configuration]]
+###[[Configuración de Nos Unimos]]
